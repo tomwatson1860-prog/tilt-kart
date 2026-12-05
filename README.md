@@ -92,7 +92,8 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
   Sakura-dori under cherry blossom, a live fish market, Akihabara's neon street, a temple quarter and a climb over
   Mount Fuji with the Pacific on the horizon. The long Shibuya stretch is a maze of tight neon streets with four ways
   through of about the same length: the street weave, an underground neon tunnel, a curly ramp up to an elevated road,
-  and a road beside the bullet-train line, where the train races you. Snow falls near Fuji's top.
+  and a road beside the bullet-train line, where the train races you. Snow falls near Fuji's top. Tokyo Sunset is
+  raced the other way round: same start and finish line, but it opens with the climb over Fuji.
 - Graphics: soft physically based materials lit by each track's own sky, real sun shadows, a glow on bright things
   (lava, flames, sparks, headlights, item boxes), smoother scenery, detailed ground, glossy items. On a slow computer
   the game lowers its own quality step by step (sharpness, then glow, then shadows, then resolution).
