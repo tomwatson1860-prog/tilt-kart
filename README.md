@@ -11,7 +11,8 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
 
 ## Play
 
-1. Open the website on a computer and enter the access code.
+1. Open the website on a computer and enter the access code. A loading screen (the Neon Phantom in the showroom)
+   covers the few seconds the game takes to build.
 2. Scan the QR code with a phone and tap **Start** (allow motion access if asked). The QR
    link carries the access code, so the phone does not ask for it.
 3. The Home screen comes first. Pick your kart (14 to choose from, including the two American karts: the Patriot Pickup, whose driver shouts "Howdy y'all!" twice a race using a voice already on your device, and the Freedom Fastback) and a track (Random, the default, for a different
@@ -34,7 +35,9 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
 7. Leaderboard: after a race, each player who finished is asked for a name (on their phone, or in the box on
    the computer; Skip is fine). The time goes on a shared online leaderboard for that track, and the results show
    the track's top 10 with your new time highlighted and your overall rank. The Home screen shows the top 5 for the
-   chosen track.
+   chosen track. Each month the board is wiped: every track keeps only its fastest time, as a gold
+   🏆 HALL OF FAME row with the name removed. Whoever beats it shows on top under their own name, but only
+   until the next monthly reset, when their name is wiped too.
 
 - Nine tracks, chosen on the Home screen (or Random: a different one each race, never the same twice in a row):
   Skyland Sprint, Inferno Keep, Aurora Glacier, Harvey Hectacre, Kremlin Crash, Baghdad Bazaar, Europa Eruption,
