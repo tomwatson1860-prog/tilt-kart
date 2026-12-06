@@ -88,6 +88,10 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
   cages, exhausts, glowing lights and underglow. A helmeted driver in a matching race suit sits at the wheel; the
   wheels spin and the front wheels steer. Each player picks their own kart on the
   Home screen; the computer drivers get a different mix of the others every race.
+- Computer drivers: they race a tight line through the corners, hop and drift to charge sparks and boost out of
+  the bends, pass karts in front of them, and close up when they fall behind, so they stay in the race. On each
+  track they learn from real driving: the lines, speeds and drift spots of the people who race there (kept in that
+  browser) and the five best recorded runs on the leaderboard. The results show how much they have studied.
 - Tokyo Midnight and Tokyo Sunset: one map of Japan, at night under a full moon or at sunset. Shibuya's crossing,
   Sakura-dori under cherry blossom, a live fish market, Akihabara's neon street, a temple quarter and a climb over
   Mount Fuji with the Pacific on the horizon. The long Shibuya stretch is a maze of tight neon streets with four ways
