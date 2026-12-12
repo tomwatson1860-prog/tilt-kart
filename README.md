@@ -17,7 +17,7 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
    link carries the access code, so the phone does not ask for it.
 3. The Home screen comes first. Pick your kart (14 to choose from, including the two American karts: the Patriot Pickup, whose driver shouts "Howdy y'all!" twice a race using a voice already on your device, and the Freedom Fastback) and a track (Random, the default, for a different
    one every race, or Skyland Sprint, Inferno Keep, Aurora Glacier, Harvey Hectacre, Kremlin Crash, Baghdad Bazaar,
-   Europa Eruption, Tokyo Midnight, Tokyo Sunset) on the phone's menu, or with the mouse or arrow keys on the computer. The track list shows four
+   Europa Eruption, Tokyo Midnight, Tokyo Sunset, Skyhive Prime) on the phone's menu, or with the mouse or arrow keys on the computer. The track list shows four
    tracks at a time and scrolls to the rest. The camera circles your kart on the start line of the chosen track.
    Press START (Enter on the keyboard) to race. Your picks are remembered on that computer. SETTINGS (under the
    track list, key O) has music on/off, Realistic graphics on/off (on for computers, off for phones; tracks with a
@@ -39,9 +39,9 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
    🏆 HALL OF FAME row with the name removed. Whoever beats it shows on top under their own name, but only
    until the next monthly reset, when their name is wiped too.
 
-- Nine tracks, chosen on the Home screen (or Random: a different one each race, never the same twice in a row):
+- Ten tracks, chosen on the Home screen (or Random: a different one each race, never the same twice in a row):
   Skyland Sprint, Inferno Keep, Aurora Glacier, Harvey Hectacre, Kremlin Crash, Baghdad Bazaar, Europa Eruption,
-  Tokyo Midnight and Tokyo Sunset. Scenery for the first three comes from each track's map file; the rest are built
+  Tokyo Midnight, Tokyo Sunset and Skyhive Prime. Scenery for the first three comes from each track's map file; the rest are built
   in the game's code. Each has
   its own road layout and landmark.
 - Baghdad Bazaar: a lap past the city's landmarks (Tahrir Square, the covered souk, the golden domes, the Baghdad
@@ -98,6 +98,13 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
   through of about the same length: the street weave, an underground neon tunnel, a curly ramp up to an elevated road,
   and a road beside the bullet-train line, where the train races you. Snow falls near Fuji's top. Tokyo Sunset is
   raced the other way round: same start and finish line, but it opens with the climb over Fuji.
+- Skyhive Prime: an invented city-planet (day or night, following your clock), raced on lanes of light in the sky
+  instead of roads, among hover cars and spaceships. The Grand Skyway runs among the towers, the Ascent spirals up to the
+  top of the city, a rooftop slalom passes the Hall of Worlds, and the Dive winds down round the mega tower. Then the
+  lane drops down a shaft into the Underdeck: a moonlit under-city of storefronts, alleys and market stalls, where a
+  narrow road runs beside sheer drops into an abyss of towers (go over the edge and you fall). The SKYBOLT launches you
+  back up to the spaceport and the Spaceport Swoop dives and climbs to the line. Three sky routes split off, each about
+  as fast as the main lane: the Spire Loop, the Hall Run round the Hall's glass orb, and the Traffic Lane.
 - Graphics: soft physically based materials lit by each track's own sky, real sun shadows, a glow on bright things
   (lava, flames, sparks, headlights, item boxes), smoother scenery, detailed ground, glossy items. On a slow computer
   the game lowers its own quality step by step (sharpness, then glow, then shadows, then resolution).
