@@ -98,7 +98,7 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
   through of about the same length: the street weave, an underground neon tunnel, a curly ramp up to an elevated road,
   and a road beside the bullet-train line, where the train races you. Snow falls near Fuji's top. Tokyo Sunset is
   raced the other way round: same start and finish line, but it opens with the climb over Fuji.
-- Skyhive Prime: an invented city-planet (day or night, following your clock), raced on lanes of light in the sky
+- Skyhive Prime: an invented city-planet, always at night, raced on lanes of light in the sky
   instead of roads, among hover cars and spaceships. The Grand Skyway runs among the towers, the Ascent spirals up to the
   top of the city, a rooftop slalom passes the Hall of Worlds, and the Dive winds down round the mega tower. Then the
   lane drops down a shaft into the Underdeck: a moonlit under-city of storefronts, alleys and market stalls, where a
