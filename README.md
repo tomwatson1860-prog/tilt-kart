@@ -82,7 +82,7 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
   turn slippery for several seconds.
 - Karts: 12 original kart models (Sunburst Sprinter, Neon Phantom, Retro Rocket, Desert Drifter, Arctic Comet,
   Volcano Viper, Garden Glider, Midnight Mach, Candy Circuit, Titan Torque, Cobalt Streak, Jungle Jumper). Each is a
-  sculpted, high-detail model built in the game: its own body shape (Grand Prix racer, wedge, 1950s streamliner, muscle
+  sculpted, high-detail model built in the game: its own body shape (Grand Prix racer, wedge, 1920s tycoon's roadster, muscle
   car, dune buggy or armoured truck), clear-coat paint with metallic flake and its own paint design and race number,
   treaded tyres with sidewall lettering, its own rims with brake discs and callipers, and extras such as wings, roll
   cages, exhausts, glowing lights and underglow. A helmeted driver in a matching race suit sits at the wheel; the
