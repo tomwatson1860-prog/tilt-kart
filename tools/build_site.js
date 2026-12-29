@@ -126,6 +126,7 @@ if (LB_KEY && !/^[A-Za-z0-9._-]{20,}$/.test(LB_KEY)) fail('LB_KEY does not look 
 if (/service_role|sb_secret_/.test(LB_KEY) || (LB_KEY.split('.').length === 3 && /service_role/.test(Buffer.from(LB_KEY.split('.')[1], 'base64').toString()))) fail('LB_KEY is a secret (service) key – use the public anon / publishable key');
 const indexParts = { GAME_JS: inline(read('game.js')), LB_URL: LB_URL, LB_KEY: LB_KEY };
 for (const m of read('index.html').matchAll(/\{\{MAP_B64:([a-z0-9-]+\.glb)\}\}/g)) indexParts['MAP_B64:' + m[1]] = fs.readFileSync(path.join(src, 'assets', m[1])).toString('base64');
+for (const m of read('index.html').matchAll(/\{\{CB:([A-Za-z0-9_]+\.(?:jpg|bin))\}\}/g)) indexParts['CB:' + m[1]] = fs.readFileSync(path.join(src, 'assets', 'cloudbreak', m[1])).toString('base64');          // Cloudbreak Cove's pictures and land
 if (Object.keys(indexParts).length < 4) fail('index.html names no map files');
 const pages = {
   'index.html': assemble('index.html', indexParts),
