@@ -224,4 +224,3 @@ drivers fill the other spots. Each screen drives its own kart; the host's screen
 shells and bananas, and passes positions on. A player who drops out is driven by the computer until they are back; if
 the host leaves, the room closes. Online race times do not go on the leaderboard.
 
-`online-test/` is the earlier test copy of this. Nothing in the main game uses it; delete the folder to remove it.
