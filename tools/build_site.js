@@ -127,6 +127,7 @@ if (/service_role|sb_secret_/.test(LB_KEY) || (LB_KEY.split('.').length === 3 &&
 const indexParts = { GAME_JS: inline(read('game.js')), LB_URL: LB_URL, LB_KEY: LB_KEY };
 for (const m of read('index.html').matchAll(/\{\{MAP_B64:([a-z0-9-]+\.glb)\}\}/g)) indexParts['MAP_B64:' + m[1]] = fs.readFileSync(path.join(src, 'assets', m[1])).toString('base64');
 for (const m of read('index.html').matchAll(/\{\{CB:([A-Za-z0-9_]+\.(?:jpg|bin))\}\}/g)) indexParts['CB:' + m[1]] = fs.readFileSync(path.join(src, 'assets', 'cloudbreak', m[1])).toString('base64');          // Cloudbreak Cove's pictures and land
+for (const m of read('index.html').matchAll(/\{\{SK:([A-Za-z0-9_]+\.(?:webp|bin))\}\}/g)) indexParts['SK:' + m[1]] = fs.readFileSync(path.join(src, 'assets', 'skyhive', m[1])).toString('base64');          // Skyhive Prime's wall pictures, sky and city models
 if (Object.keys(indexParts).length < 4) fail('index.html names no map files');
 const pages = {
   'index.html': assemble('index.html', indexParts),
