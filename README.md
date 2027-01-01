@@ -215,3 +215,8 @@ a realistic time, kart 1-12) and the public key can only read and add rows: chan
 back-dating them, is refused. To remove a name, delete its row in the Supabase dashboard (Table Editor, `scores`).
 Free Supabase projects pause after a week with no activity; if the leaderboard stops loading after a quiet spell,
 sign in to Supabase and restore the project (no scores are lost).
+
+## Online rooms (private test)
+
+`online-test/` is a separate, locked copy of the game for trying online races: up to four people, each on their own screen, on Skyland Sprint.
+It opens with the same access code. Its leaderboard is off. The main game does not link to it or use it; delete the folder to remove it.
