@@ -18,7 +18,8 @@ in the visitor's browser, so this repository holds no readable copy of it. Ask t
 3. The Home screen comes first. Pick your kart (14 to choose from, including the Freedom Fastback, an American V8 sports car, and Tom's Tundra, a full-size crew-cab pickup built at its real proportions from the owner's own photos) and a track (Random, the default, for a different
    one every race, or Skyland Sprint, Inferno Keep, Aurora Glacier, Harvey Hectacre, Kremlin Crash, Baghdad Bazaar,
    Europa Eruption, Tokyo Midnight, Tokyo Sunset, Skyhive Prime, Cloudbreak Cove) on the phone's menu, or with the mouse or arrow keys on the computer. The track list shows four
-   tracks at a time and scrolls to the rest. The camera circles your kart on the start line of the chosen track.
+   tracks at a time and scrolls to the rest. The kart you are choosing turns on a stand in
+   the middle of the screen (and in the online room), with the chosen track behind it.
    Press START (Enter on the keyboard) to race. Your picks are remembered on that computer. SETTINGS (under the
    track list, key O) has music on/off, Realistic graphics on/off (on for computers, off for phones; tracks with a
    realistic look: Kremlin Crash, Baghdad Bazaar, Europa Eruption, Tokyo Midnight and Tokyo Sunset) and the keyboard keys. SHOWROOM (key G) shows the karts on a turntable in
