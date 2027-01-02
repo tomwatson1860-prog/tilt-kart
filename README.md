@@ -219,8 +219,10 @@ sign in to Supabase and restore the project (no scores are lost).
 ## Online rooms
 
 RACE ONLINE on the Home screen: one person opens a room, and up to three others join with its 5-letter code or the
-invite link (they need the access code too). Everyone races on their own screen, on Skyland Sprint, and computer
-drivers fill the other spots. Each screen drives its own kart; the host's screen also runs the computer drivers, the
+invite link (they need the access code too). Everyone picks their own kart in the room and votes
+for a map; the most votes win, a tie is settled by chance, and the votes are cleared after each race. Everyone races on
+their own screen and computer drivers fill the other spots. Track events (lava, ice, meteors, trains, tides) follow the
+host's clock and a shared seed, or are announced by the host, so every screen shows the same ones. Each screen drives its own kart; the host's screen also runs the computer drivers, the
 shells and bananas, and passes positions on. A player who drops out is driven by the computer until they are back; if
 the host leaves, the room closes. Online race times do not go on the leaderboard.
 
