@@ -224,5 +224,6 @@ for a map; the most votes win, a tie is settled by chance, and the votes are cle
 their own screen and computer drivers fill the other spots. Track events (lava, ice, meteors, trains, tides) follow the
 host's clock and a shared seed, or are announced by the host, so every screen shows the same ones. Each screen drives its own kart; the host's screen also runs the computer drivers, the
 shells and bananas, and passes positions on. A player who drops out is driven by the computer until they are back; if
-the host leaves, the room closes. Online race times do not go on the leaderboard.
+the host leaves, the room closes. Online race times do not go on the leaderboard. Fly mode (type FLY, or hold
+back and tap X three times) works online too; landing puts the kart back where it took off.
 
